@@ -1,0 +1,5 @@
+pandas
+ipykernel
+scikit-learn
+matplotlib
+ucimlrepo
